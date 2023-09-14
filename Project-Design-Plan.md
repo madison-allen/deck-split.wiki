@@ -7,7 +7,9 @@
    - An overlay that lets you see your current time/split
       - This should be configurable to hide/display overlay with hotkey
       - Could potentially be in the footer or header of the screen (if that is possible in-game)
+      - This could be a late V1 feature or V2 feature. The current focus is to get the overall system working.
    - Toast notifications for split times
+      - Until the overlay is implemented, this will be the only way to monitor splits during a run.
       - Can be enabled/disabled
       - Cannot be enabled while split overlay is enabled
    - Storage for runs
